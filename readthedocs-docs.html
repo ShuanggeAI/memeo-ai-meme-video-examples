@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Memeo Documentation — One-Photo AI Short-Form Video Templates &amp; Streamable HTTP MCP API</title>
+  <meta name="description" content="Official technical documentation for Memeo (memeo.app): template-first one-photo AI meme and short-form video generation with synchronized audio and public Streamable HTTP MCP JSON-RPC 2.0 server." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #18181b; max-width: 860px; margin: 0 auto; padding: 2.5rem 1.5rem; background: #fafafa; }
+    h1 { font-size: 2rem; margin-bottom: 0.75rem; }
+    h2 { font-size: 1.35rem; margin-top: 2rem; border-bottom: 1px solid #e4e4e7; padding-bottom: 0.4rem; }
+    pre { background: #18181b; color: #f4f4f5; padding: 1rem; border-radius: 8px; overflow-x: auto; font-size: 0.88rem; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Memeo Technical Documentation &amp; MCP Server Reference</h1>
+  <p><strong>Memeo</strong> (<a href="https://memeo.app">https://memeo.app</a>) is a template-first, single-photo AI short-form video generator built on TanStack Start and Cloudflare Workers. Creators upload one photo—with zero prompt writing or timeline editing—to generate 10-second vertical 9:16 videos with synchronized audio.</p>
+  <h2>1. Template-First One-Photo Video Workflows</h2>
+  <ul>
+    <li><strong>Main Web App:</strong> <a href="https://memeo.app">Memeo AI Meme &amp; Short-Form Video Generator</a> — one-photo templates with synced audio and starter credits.</li>
+    <li><strong>Privacy-Safe Holiday Workflow:</strong> <a href="https://memeo.app/santa-cam">Santa Cam AI Security Video Templates</a> — create living-room or porch Santa sighting clips from one empty-room photo (zero child photos uploaded).</li>
+    <li><strong>Pop-Culture Parody Templates:</strong> <a href="https://memeo.app/gta-6-ai-video-generator">GTA 6 AI Video Generator</a> — pre-timed trailer and loading-screen parody clips for Shorts, Reels, and TikTok.</li>
+    <li><strong>Streamable HTTP MCP Documentation:</strong> <a href="https://memeo.app/mcp">Memeo MCP Server Docs</a> (JSON-RPC 2.0 endpoint: <code>https://memeo.app/api/mcp</code>).</li>
+  </ul>
+  <h2>2. Streamable HTTP MCP Quickstart (JSON-RPC 2.0)</h2>
+  <pre>curl -sS https://memeo.app/api/mcp \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json, text/event-stream" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'</pre>
+  <h2>3. Archival &amp; Reference Links</h2>
+  <ul>
+    <li><a href="https://zenodo.org/records/25363427">Zenodo Technical Note (DOI 10.5281/zenodo.25363427)</a></li>
+    <li><a href="https://shuanggeai.github.io/memeo-ai-meme-video-examples/">Memeo Template Examples Archive</a></li>
+  </ul>
+  <footer><p>&copy; 2026 <a href="https://memeo.app">Memeo</a>. CC-BY-4.0.</p></footer>
+</body>
+</html>
